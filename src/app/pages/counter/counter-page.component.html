@@ -1,0 +1,21 @@
+<div class="card text-center">
+  <div class="card-body">
+    <h1 class="card-title">{{ counter() }}</h1>
+    <button
+      type="button"
+      class="btn btn-outline-primary m-2"
+      (click)="incrementDecrementCounter(-1)"
+    >
+      -1
+    </button>
+
+    <button type="button" class="btn btn-outline-primary m-2" (click)="resetCounter()">0</button>
+    <button
+      type="button"
+      class="btn btn-outline-primary m-2"
+      (click)="incrementDecrementCounter(1)"
+    >
+      +1
+    </button>
+  </div>
+</div>

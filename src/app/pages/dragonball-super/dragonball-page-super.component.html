@@ -1,0 +1,11 @@
+<h1>DragonBall</h1>
+<section class="row">
+
+    <div class="col-12 col-sm-6">
+      <app-character-add   (newCharacter)="dragonballService.addCharacter($event)" />
+    </div>
+
+    <div class="col-12 col-sm-6">
+      <app-character-list  [characters]="dragonballService.characters()" listTitle="¡Lista de Personajes!"/>
+      </div>
+</section>
